@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Redes Cisco CCNA
 
 Repositório dedicado aos meus estudos de Redes de Computadores, com foco na formação **Cisco CCNA**.
