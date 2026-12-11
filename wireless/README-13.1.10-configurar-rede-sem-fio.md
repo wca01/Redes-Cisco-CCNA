@@ -39,9 +39,9 @@ A atividade utiliza os seguintes equipamentos:
 
    | Parâmetro | Resultado |
    |---|---|
-   | Endereço IPv4 do Admin | `PREENCHER` |
-   | Máscara de sub-rede | `PREENCHER` |
-   | Gateway padrão | `PREENCHER` |
+   | Endereço IPv4 do Admin | `192.168.0.100` |
+   | Máscara de sub-rede | `255.255.255.0` |
+   | Gateway padrão | `1902.168.0.1` |
 
 4. Em `Admin > Desktop > Web Browser`, acesse `http://192.168.0.1`.
 5. Faça login com o usuário e a senha padrão `admin` / `admin` (credenciais do cenário de laboratório).
@@ -150,10 +150,10 @@ ipconfig /renew
 
 | Parâmetro | Resultado |
 |---|---|
-| Endereço IPv4 do Admin | `PREENCHER` |
-| Máscara de sub-rede | `PREENCHER` |
-| Gateway padrão | `PREENCHER` |
-| Servidor DNS | `PREENCHER` |
+| Endereço IPv4 do Admin | `192.168.50.101` |
+| Máscara de sub-rede | `255.255.255.0` |
+| Gateway padrão | `192.168.50.1` |
+| Servidor DNS | `209.165.201.1` |
 
 5. Teste novamente o acesso a `www.cisco.pka`.
 6. Renove também os endereços IP dos demais laptops e valide a navegação.
@@ -162,37 +162,19 @@ ipconfig /renew
 
 Preencha esta seção depois de executar o arquivo no Packet Tracer.
 
-- [ ] Admin recebeu endereço IPv4 por DHCP.
-- [ ] Admin acessou a interface web do WR.
-- [ ] Interface Internet do WR recebeu os parâmetros estáticos definidos.
-- [ ] Admin acessou `www.cisco.pka`.
-- [ ] SSID `aCompany` foi configurado em 2,4 GHz, canal 6.
-- [ ] Segurança WPA2 Personal com AES foi aplicada.
-- [ ] Laptop1 e Laptop2 conectaram-se à rede sem fio.
-- [ ] AP foi conectado ao WR e configurado.
-- [ ] Laptop3 conectou-se conforme o comportamento observado no cenário.
-- [ ] Senha administrativa do WR foi alterada.
-- [ ] Rede LAN foi alterada para `192.168.50.0/24`.
-- [ ] Clientes renovaram seus endereços IP.
-- [ ] Clientes mantiveram conectividade com `www.cisco.pka`.
-
-### Perguntas do roteiro
-
-**1. O endereço IP do Admin está dentro do intervalo DHCP? Isso é esperado? Explique.**
-
-Resposta: `PREENCHER APÓS A EXECUÇÃO`.
-
-**2. Por que o navegador apresenta Request Timeout depois da alteração do endereço LAN do roteador?**
-
-Resposta: `PREENCHER APÓS A EXECUÇÃO`.
-
-**3. Quais são as novas informações IP recebidas pelo Admin após `ipconfig /renew`?**
-
-Resposta: `PREENCHER APÓS A EXECUÇÃO`.
-
-**4. Por que o Laptop1 aparece conectado ao AP em vez do WR?**
-
-Resposta: `PREENCHER APÓS A EXECUÇÃO`.
+- [x] Admin recebeu endereço IPv4 por DHCP.
+- [x] Admin acessou a interface web do WR.
+- [x] Interface Internet do WR recebeu os parâmetros estáticos definidos.
+- [x] Admin acessou `www.cisco.pka`.
+- [x] SSID `aCompany` foi configurado em 2,4 GHz, canal 6.
+- [x] Segurança WPA2 Personal com AES foi aplicada.
+- [x] Laptop1 e Laptop2 conectaram-se à rede sem fio.
+- [x] AP foi conectado ao WR e configurado.
+- [x] Laptop3 conectou-se conforme o comportamento observado no cenário.
+- [x] Senha administrativa do WR foi alterada.
+- [x] Rede LAN foi alterada para `192.168.50.0/24`.
+- [x] Clientes renovaram seus endereços IP.
+- [x] Clientes mantiveram conectividade com `www.cisco.pka`.
 
 ## Conceitos praticados
 
@@ -204,13 +186,6 @@ Resposta: `PREENCHER APÓS A EXECUÇÃO`.
 - **Ponto de acesso (AP):** conecta clientes sem fio à rede local cabeada e amplia a cobertura WLAN.
 - **Gateway padrão:** endereço do roteador usado para alcançar redes externas.
 - **Renovação DHCP:** solicitação de uma nova configuração IP ao servidor DHCP.
-
-## Como executar
-
-1. Abra o Cisco Packet Tracer.
-2. Selecione **File > Open**.
-3. Abra `13.1.10-packet-tracer-configurar-rede-sem-fio.pkt`.
-4. Execute as etapas deste documento e complete os campos de resultados.
 
 ## Referência
 
