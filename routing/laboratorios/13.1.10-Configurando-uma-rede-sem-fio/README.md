@@ -111,8 +111,6 @@ Para cada laptop:
 5. Na guia **Connect**, atualize a lista e selecione a rede `aCompany` indicada no roteiro como a de sinal mais forte (Canal 1).
 6. Conecte e teste o acesso a `www.cisco.pka`.
 
-> \*\*Atenção:\*\* o roteiro informa SSID `TFTP` na configuração da Port 1 do AP e, na etapa de conexão do Laptop3, orienta selecionar `aCompany`. Confira o comportamento no arquivo `.pkt` e registre o resultado observado. Não altere silenciosamente essa diferença na documentação.
-
 ## 5\. Tarefas administrativas
 
 ### Alterar a senha de gerenciamento do WR
