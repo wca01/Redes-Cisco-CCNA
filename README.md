@@ -39,6 +39,7 @@ O objetivo é documentar conhecimentos teóricos, configurações de equipamento
 |---|---|
 | [10.1.4 – Configuração inicial do roteador](routing/laboratorios/10.1.4-configuracao-inicial-router/) | Configuração de hostname, senhas, banner MOTD e salvamento na NVRAM |
 | [13.1.10 - Configurando uma rede sem fio](routing/laboratorios/13.1.10-Configurando-uma-rede-sem-fio/) | Configuração de roteador wireless, SSID, segurança WPA2, DHCP, conexão de clientes e ponto de acesso (AP) utilizando Cisco Packet Tracer. |
+| [14.3.5 - Revisão Configuração de um roteador ](routing/laboratorios/14.3.5-revisao-configuracao-roteador/) |Configuração básica do roteador Cisco, IPv4, IPv6, SSH, verificação de interfaces e tabela de roteamento.|
 
 ## Metodologia de estudo
 
