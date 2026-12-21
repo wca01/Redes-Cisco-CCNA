@@ -34,7 +34,9 @@ A topologia utiliza três roteadores:
 - **ISP1:** provedor principal.
 - **ISP2:** provedor secundário, utilizado como caminho alternativo.
 
-![Topologia](C:\\Users\\wellington.almeida\\Redes-Cisco-CCNA\\routing\\laboratorios\\15.6.1-rotas-estaticas-ipv4-ipv6\\arquivos\\15-6-1-map.png)
+
+
+<img src="./arquivos/15-6-1-map.png" alt="topologia" width="700">
 
 
 
