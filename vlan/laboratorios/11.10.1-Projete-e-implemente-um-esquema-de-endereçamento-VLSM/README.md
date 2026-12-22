@@ -89,7 +89,7 @@ Considerando a associação das interfaces às LANs conforme a topologia:
 
 
 
-![11.10.1-map.png](.\\arquivos\\11.10.1-map.png)
+![11.10.1-map.png](./arquivos/11.10.1-map.png)
 
 ## 6. Configuração dos dispositivos
 
